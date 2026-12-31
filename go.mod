@@ -1,9 +1,9 @@
 module github.com/edanko/moses
 
-go 1.27.0
+go 1.27.5
 
 require (
-	github.com/edanko/aveva-go v0.1.1
+	github.com/edanko/aveva-go v0.1.2
 	github.com/edanko/dxf v1.0.2
 	github.com/xuri/excelize/v2 v2.11.1
 	gopkg.in/yaml.v3 v3.0.1

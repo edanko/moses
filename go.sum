@@ -1,5 +1,5 @@
-github.com/edanko/aveva-go v0.1.1 h1:bydyc4/ARvr6GEwEu/yTaM+Rv9XopcOVYrtKAh+qwiA=
-github.com/edanko/aveva-go v0.1.1/go.mod h1:vQVeX88HI210NAEr2qYQfdD31AQrxdVXmQUaQn/5xLM=
+github.com/edanko/aveva-go v0.1.2 h1:RtpTkD5UUX5vireofUp1eRbBC8u3YOv0WLJiSZnXycI=
+github.com/edanko/aveva-go v0.1.2/go.mod h1:0zIoH3s4lvjXjL70p6Guqf+RSMgDKtknf7xCQ7CX40M=
 github.com/edanko/dxf v1.0.2 h1:lQccqqUmHGn2q2C0aJyp3tRRKK4fgL1y/8VIZO7jOUc=
 github.com/edanko/dxf v1.0.2/go.mod h1:bjOBl/BqajlPtmTUk9LaY/G7XXw/KqdfIus/eKsNUno=
 github.com/richardlehane/mscfb v1.0.10 h1:6VG0t9eKqVvpNWFDr/4UZP65k7bo1BmcmyXXvuXekL4=
